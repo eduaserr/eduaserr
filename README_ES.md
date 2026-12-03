@@ -1,135 +1,92 @@
-# Eduaserr
+# Eduardo José Serrano Rodríguez
 
-**Desarrollador de software | Programación de sistemas | C / C++**
+<p align="center">
+  <strong>Desarrollador de software full-stack · 42 Málaga</strong><br>
+  Construyendo desde los fundamentos: de los sistemas Unix a las aplicaciones prácticas.
+</p>
 
-Construyo software desde sus fundamentos. Me centro en comprender los
-sistemas, resolver problemas y escribir código limpio y mantenible.
-
-------------------------------------------------------------------------
+<p align="center">
+  <a href="https://github.com/eduaserr">GitHub</a> ·
+  <a href="https://www.linkedin.com/in/eduardo-jos%C3%A9-serrano-rodr%C3%ADguez-37b858187/">LinkedIn</a> ·
+  <a href="mailto:EduinProgress@hotmail.com">Email</a>
+</p>
 
 [English](README.md) | Español
 
+---
+
 ## 01. Sobre mí
 
-Soy desarrollador de software y me interesa comprender cómo funciona el
-software, desde la programación de bajo nivel hasta las aplicaciones
-completas.
+Soy desarrollador de software y estudiante de **42 Málaga**. Estoy construyendo una base sólida en C, C++ y sistemas Unix, mientras avanzo hacia el desarrollo full-stack. Me gusta entender cómo funcionan las cosas, resolver problemas con proyectos prácticos y escribir código claro y fácil de mantener.
 
-Me gusta explorar la arquitectura de sistemas, la resolución de
-problemas, los algoritmos y el diseño de software. Valoro el código
-comprensible, eficiente y fácil de mantener.
+Vivo en Málaga y sigo profundizando en C++ y sistemas mientras desarrollo aplicaciones útiles y aprendo haciendo.
 
-Actualmente sigo desarrollando mis habilidades mediante el currículo de
-42 y proyectos personales.
-
-------------------------------------------------------------------------
+---
 
 ## 02. Tecnologías
 
-**Lenguajes de programación**
+<p>
+  <img alt="C" src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white">
+  <img alt="C++" src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white">
+  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
+  <img alt="Bash" src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white">
+  <img alt="Linux" src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black">
+  <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white">
+  <img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white">
+</p>
 
-- C
-- C++
-- Python
+Programación de sistemas · Redes · Concurrencia · Algoritmos · Contenedores
 
-**Herramientas y entorno**
-
-- Linux
-- Git y GitHub
-- Bash
-- Make
-
-------------------------------------------------------------------------
+---
 
 ## 03. Proyectos destacados
 
-### IRC Server
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/eduaserr/minishell">Minishell</a></strong><br>
+      <sub>C · Unix</sub><br><br>
+      Shell modular con ejecución de comandos, built-ins, pipes, redirecciones, gestión del entorno y señales.
+    </td>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/Santiago-Scheinig/IRC">ft_irc</a></strong><br>
+      <sub>C++98 · TCP/IP</sub><br><br>
+      Servidor IRC colaborativo con sockets no bloqueantes y <code>poll()</code>, canales, autenticación y mensajería privada.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/eduaserr/Inception">Inception</a></strong><br>
+      <sub>Docker · Linux · NGINX</sub><br><br>
+      Infraestructura WordPress en contenedores, con HTTPS, PHP-FPM, MariaDB, una red privada y datos persistentes.
+    </td>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/char-projects/spatial-computing/tree/cschnath">EyeContact</a></strong><br>
+      <sub>Python · OpenCV · YOLO · Hackathon</sub><br><br>
+      Prototipo de conciencia espacial asistida que detecta personas, vehículos y obstáculos. Contribuí a la ideación, la documentación técnica y parte del desarrollo; el equipo obtuvo el primer puesto en el HackReality Spatial Computing Hackathon.
+    </td>
+  </tr>
+</table>
 
-**C++ · Redes · TCP/IP · Sockets**
+[Explora todos mis repositorios →](https://github.com/eduaserr?tab=repositories)
 
-Implementación de un servidor IRC en C++, centrada en la comunicación
-de red, la gestión de clientes y el tratamiento del protocolo.
+---
 
-### Minishell
+## 04. Actividad en GitHub
 
-**C · Unix · Procesos · Descriptores de archivo**
+<p>
+  <img alt="Seguidores en GitHub" src="https://img.shields.io/github/followers/eduaserr?label=Seguidores&logo=github&style=flat">
+  <img alt="Última actualización de 42cursus" src="https://img.shields.io/github/last-commit/eduaserr/42cursus?label=42%20cursus%20actualizado&logo=github">
+</p>
 
-Implementación de una shell Unix que explora la creación de procesos,
-la ejecución de comandos, las tuberías, las redirecciones y la gestión
-del entorno.
+---
 
-### Push Swap
+## 05. Contacto
 
-**C · Algoritmos · Estructuras de datos**
+Estoy abierto a oportunidades de desarrollo de software en Málaga, presenciales, híbridas o remotas, y a colaboraciones en las que pueda aportar, compartir ideas y seguir aprendiendo.
 
-Proyecto de ordenación centrado en la optimización de algoritmos, las
-operaciones con pilas y la toma de decisiones basada en costes.
-
-### EyeConact
-
-**Computación espacial · Trabajo en equipo · Hackathon**
-
-Proyecto colaborativo desarrollado durante el HackReality Spatial
-Computing Hackathon, galardonado con el primer puesto.
-
-------------------------------------------------------------------------
-
-## 04. Índice de proyectos
-
-### Programación de sistemas
-
-- IRC Server - C++
-- Minishell - C
-- Minitalk - C
-- Philosophers - C
-
-### Algoritmos y estructuras de datos
-
-- Push Swap - C
-- PmergeMe - C++
-- Span - C++
-- Easyfind - C++
-
-### Librerías de C
-
-- Libft
-- ft_printf
-- Get Next Line
-
-### Gráficos y aplicaciones
-
-- So_Long - C / MLX42
-- EyeConact - Spatial Computing
-
-### Desarrollo en C++
-
-- C++ Modules
-- BitcoinExchange
-- BigInt
-- Ejercicios y exámenes de C++
-
-### Retos de programación
-
-- Ejercicios de examen de 42
-- Life - C
-- Polyset - C++
-
-------------------------------------------------------------------------
-
-## 05. Actualmente
-
-- Mejorando mis conocimientos de C++ y diseño orientado a objetos.
-- Explorando redes y arquitectura de sistemas.
-- Desarrollando proyectos con código limpio y mantenible.
-
-------------------------------------------------------------------------
-
-## 06. Contacto
-
-- GitHub: [@eduaserr](https://github.com/eduaserr)
-- LinkedIn: Pendiente
-- Email: Pendiente
-
-------------------------------------------------------------------------
+[Email](mailto:EduinProgress@hotmail.com) ·
+[LinkedIn](https://www.linkedin.com/in/eduardo-jos%C3%A9-serrano-rodr%C3%ADguez-37b858187/) ·
+[GitHub](https://github.com/eduaserr)
 
 *Siempre aprendiendo. Siempre construyendo.*
