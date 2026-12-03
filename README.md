@@ -1,7 +1,6 @@
-# Eduardo José Serrano Rodríguez
+# Full-stack Software Developer · 42 Málaga Network
 
 <p align="center">
-  <strong>Full-stack Software Developer · 42 Málaga Network</strong><br>
   Building from the ground up — from Unix systems to practical applications.
 </p>
 
