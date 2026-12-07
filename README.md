@@ -18,7 +18,7 @@ English | [Español](README_ES.md)
 
 I'm a software developer and student at **42 Málaga**, building a strong foundation in C, C++ and Unix systems as I grow toward full-stack development. I enjoy understanding how things work under the hood, solving problems through hands-on projects, and writing clear, maintainable code.
 
-Based in Málaga, Spain. Currently deepening my C++ and systems knowledge while building useful applications and learning by doing.
+Currently deepening my C++ and systems knowledge while building useful applications and learning by doing.
 
 ---
 
