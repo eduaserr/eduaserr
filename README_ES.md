@@ -19,7 +19,7 @@
 
 Soy desarrollador de software y estudiante de **42 Málaga**. Estoy construyendo una base sólida en C, C++ y sistemas Unix, mientras avanzo hacia el desarrollo full-stack. Me gusta entender cómo funcionan las cosas, resolver problemas con proyectos prácticos y escribir código claro y fácil de mantener.
 
-Vivo en Málaga y sigo profundizando en C++ y sistemas mientras desarrollo aplicaciones útiles y aprendo haciendo.
+Sigo profundizando en C++ y sistemas mientras desarrollo aplicaciones útiles y aprendo haciendo.
 
 ---
 
